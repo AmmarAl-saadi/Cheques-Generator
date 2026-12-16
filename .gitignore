@@ -16,8 +16,8 @@ PUSH_TO_GITHUB.bat
 
 # Build artifacts
 desktop_app/
-DCTech Cheques Desktop/
-DCTech Cheques Desktop.zip
+*Cheques Desktop/
+*Cheques Desktop.zip
 live_project.zip
 live_project_no_exe.zip
 project.zip
