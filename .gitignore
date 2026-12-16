@@ -1,0 +1,45 @@
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+
+# Local helper scripts
+PUSH_TO_GITHUB.bat
+
+# Build artifacts
+desktop_app/
+DCTech Cheques Desktop/
+DCTech Cheques Desktop.zip
+live_project.zip
+live_project_no_exe.zip
+project.zip
+update.zip
+vendor.zip
+
+# Large binary files
+public/*.zip
+public/*.exe
+
+# Sensitive files
+*.key
+*.pem
+*.p12
+
+# Strict secret, dump & scratch exclusions
+.env.*
+!.env.example
+*.sql
+*.sqlite
+*.sqlite3
+.freebuff/
+.agents/
+.claude/
+.cursor/
