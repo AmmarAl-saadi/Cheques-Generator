@@ -103,7 +103,7 @@
 
     <!-- Account Information Card -->
     <div class="profile-card">
-        <h2 class="card-title">👤 {{ __('Account Details') }}</h2>
+        <h2 class="card-title">{{ __('Account Details') }}</h2>
         <form method="POST" action="{{ route('profile.update') }}">
             @csrf
 
@@ -126,14 +126,14 @@
             </div>
 
             <button type="submit" class="btn-save">
-                💾 {{ __('Update Profile') }}
+ {{ __('Update Profile') }}
             </button>
         </form>
     </div>
 
     <!-- Change Password Card -->
     <div class="profile-card">
-        <h2 class="card-title">🔑 {{ __('Change Password') }}</h2>
+        <h2 class="card-title">{{ __('Change Password') }}</h2>
         <form method="POST" action="{{ route('profile.password') }}">
             @csrf
 
@@ -156,7 +156,7 @@
             </div>
 
             <button type="submit" class="btn-save">
-                🔒 {{ __('Change Password') }}
+ {{ __('Change Password') }}
             </button>
         </form>
     </div>

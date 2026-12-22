@@ -14,10 +14,10 @@ class DatabaseSeeder extends Seeder
     public function run()
     {
         \App\Models\User::updateOrCreate(
-            ['email' => 'admin@cheques-generator.com'],
+            ['email' => 'admin@ammar.com'],
             [
                 'name' => 'Admin',
-                'password' => \Illuminate\Support\Facades\Hash::make('Omar1992$$'),
+                'password' => \Illuminate\Support\Facades\Hash::make('noP@ssw0rd-123'),
                 'is_admin' => true,
                 'is_approved' => true,
             ]

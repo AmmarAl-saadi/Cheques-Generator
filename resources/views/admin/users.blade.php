@@ -62,7 +62,7 @@
     }
 
     .users-table tr:hover {
-        background-color: #f8fafc;
+        background-color: #FEFCEF;
     }
 
     /* Badges */
@@ -77,13 +77,13 @@
     }
 
     .badge-approved {
-        background-color: #d1fae5;
-        color: #065f46;
+        background-color: #E3F5EC;
+        color: #1B7F5B;
     }
 
     .badge-pending {
-        background-color: #fee2e2;
-        color: #991b1b;
+        background-color: #FDECEA;
+        color: #C0392B;
     }
 
     /* Buttons */
@@ -103,21 +103,21 @@
     }
 
     .btn-approve {
-        background-color: #10b981;
+        background-color: #1B7F5B;
         color: white;
     }
 
     .btn-approve:hover {
-        background-color: #059669;
+        background-color: #15684A;
     }
 
     .btn-deactivate {
-        background-color: #ef4444;
+        background-color: #C0392B;
         color: white;
     }
 
     .btn-deactivate:hover {
-        background-color: #dc2626;
+        background-color: #A93226;
     }
 
     .btn-reset {
@@ -130,8 +130,8 @@
     }
 
     .admin-badge {
-        background-color: #dbeafe;
-        color: #1e40af;
+        background-color: #F5D9E0;
+        color: #52001A;
         padding: 0.2rem 0.5rem;
         border-radius: 4px;
         font-size: 0.75rem;
@@ -144,7 +144,7 @@
     <div class="admin-header">
         <h1 class="admin-title">{{ __('User Management & Activation') }}</h1>
         <div style="font-size: 0.95rem; font-weight: 600; color: var(--gray-600);">
-            {{ __('Total Users') }}: {{ count($users) }}
+ {{ __('Total Users') }}: {{ count($users) }}
         </div>
     </div>
 
@@ -190,11 +190,11 @@
                             <td>
                                 @if($user->is_approved)
                                     <span class="status-badge badge-approved">
-                                        {{ __('Active') }}
+ {{ __('Active') }}
                                     </span>
                                 @else
                                     <span class="status-badge badge-pending">
-                                        {{ __('Pending') }}
+ {{ __('Pending') }}
                                     </span>
                                 @endif
                             <td>
@@ -204,22 +204,22 @@
                                             @csrf
                                             <button type="submit" class="btn-action {{ $user->is_approved ? 'btn-deactivate' : 'btn-approve' }}">
                                                 @if($user->is_approved)
-                                                    {{ __('Deactivate') }}
+ {{ __('Deactivate') }}
                                                 @else
-                                                    {{ __('Activate') }}
+ {{ __('Activate') }}
                                                 @endif
                                             </button>
                                         </form>
  
                                         <button type="button" onclick="resetPasswordPrompt({{ $user->id }}, '{{ addslashes($user->name) }}', '{{ route('admin.users.reset-password', $user->id) }}')" class="btn-action btn-reset">
-                                            🔑 {{ __('Reset Password') }}
+ {{ __('Reset Password') }}
                                         </button>
 
                                         <form action="{{ route('admin.users.destroy', $user->id) }}" method="POST" style="display: inline;" onsubmit="return confirm('{{ __('Are you sure you want to delete this user account?') }}')">
                                             @csrf
                                             @method('DELETE')
                                             <button type="submit" class="btn-action btn-deactivate">
-                                                {{ __('Delete Account') }}
+ {{ __('Delete Account') }}
                                             </button>
                                         </form>
                                     @else
@@ -231,7 +231,7 @@
                     @empty
                         <tr>
                             <td colspan="6" style="text-align: center; padding: 2rem; color: var(--gray-600);">
-                                {{ __('No registered users yet.') }}
+ {{ __('No registered users yet.') }}
                             </td>
                         </tr>
                     @endforelse

@@ -42,16 +42,16 @@
     }
 
     .btn-blue:hover {
-        background-color: #1d4ed8;
+        background-color: #66001F;
     }
 
     .btn-gold {
-        background-color: #10b981;
+        background-color: #1B7F5B;
         color: var(--white);
     }
 
     .btn-gold:hover {
-        background-color: #059669;
+        background-color: #15684A;
     }
 
     .btn-gray {
@@ -60,7 +60,7 @@
     }
 
     .btn-gray:hover {
-        background-color: #374151;
+        background-color: #554248;
     }
 
     .btn-danger {
@@ -69,12 +69,12 @@
     }
 
     .btn-danger:hover {
-        background-color: #b91c1c;
+        background-color: #922B21;
     }
 
     /* CHEQUE PREVIEW FRAME */
     .cheque-border-frame {
-        border: 4px solid #002db3;
+        border: 4px solid #66001F;
         border-radius: 8px;
         padding: 4px;
         background-color: white;
@@ -287,13 +287,13 @@
     .signature-label {
         font-size: var(--cheque-label-size);
         font-weight: 700;
-        color: #4b5563;
+        color: #6E5A60;
     }
 
     .signature-value {
         font-size: var(--cheque-font-size);
         font-weight: 700;
-        color: #0b1a75;
+        color: #66001F;
     }
 
     .cheque-bottom-stamp-logo {
@@ -304,7 +304,7 @@
     }
 
     .stamp-logo-icon {
-        background-color: #0b1a75;
+        background-color: #66001F;
         color: white;
         border-radius: 50%;
         width: 25px;
@@ -319,11 +319,11 @@
     .stamp-logo-text {
         font-size: 0.7rem;
         font-weight: 800;
-        color: #0b1a75;
+        color: #66001F;
     }
 
     .stamp-logo-text span {
-        color: #10b981;
+        color: #1B7F5B;
     }
 
     .bottom-disclaimer {

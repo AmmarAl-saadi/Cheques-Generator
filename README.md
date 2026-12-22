@@ -1,45 +1,42 @@
-# Cheques Generator (MENA) — Corporate Bank Cheque Printing & Approval Suite
+# Cheques Generator (شيكاتي) — MENA Bank Cheque Printing Suite
 
-[![Interactive Online Demo](https://img.shields.io/badge/Interactive%20Demo-Try%20Online-10B981?style=for-the-badge)](https://ammaral-saadi.github.io/Portfolio/demos/cheques)
-[![Portfolio Case Study](https://img.shields.io/badge/Architecture-Case%20Study-0F172A?style=for-the-badge)](https://ammaral-saadi.github.io/Portfolio/projects/cheques-management-printing-system)
-[![Laravel](https://img.shields.io/badge/Laravel-MVC-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-RTL-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
-[![Electron](https://img.shields.io/badge/Desktop-Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)](https://www.electronjs.org)
+Bilingual (**Arabic RTL / English**) web application built with **Laravel** for generating, previewing, archiving, and printing pixel-aligned corporate bank cheques with automated **Arabic Tafqeet** (amount-in-words) support.
 
-> **Live Interactive Online Demo:** [https://ammaral-saadi.github.io/Portfolio/demos/cheques](https://ammaral-saadi.github.io/Portfolio/demos/cheques)  
-> **Architecture Case Study:** [https://ammaral-saadi.github.io/Portfolio/projects/cheques-management-printing-system](https://ammaral-saadi.github.io/Portfolio/projects/cheques-management-printing-system)
-
-A bilingual (Arabic/English) corporate cheque management, alignment preview, and printing platform built for finance teams in Jordan and the MENA region — available both as a **Laravel web application** and an **Electron desktop wrapper**.
+**Live Interactive Demo (No Login Required):** https://ammaral-saadi.github.io/Portfolio/demos/cheques  
+**All Live Demos:** https://ammaral-saadi.github.io/Portfolio/demos
 
 ---
 
 ## Key Features
+- **Multi-Bank Templates:** Supports 4 Jordanian bank cheque layouts with live visual preview.
+- **Automated Arabic Tafqeet:** Converts numeric amounts into exact Arabic/English words (`JOD`, `USD`, `EUR`).
+- **History & Audit Ledger:** Full issued-cheque log with search, filtering, and PDF report export.
+- **Approval & Admin Controls:** Admin user management with approval gates and clean inline Blade styling (no frontend build required).
+- **Consistent Design System:** **Burgundy (`#66001F`) & Cream (`#FEFCEF`)** theme with `Plus Jakarta Sans` + `Cairo`.
 
-- **Real-Time Synchronized Cheque Preview:** Instant pixel-accurate preview matching physical bank leaves before printing.
-- **4 Jordanian Bank Templates:** Pre-calibrated layouts for **Arab Bank**, **Housing Bank**, **Jordan Kuwait Bank**, and the **Unified Jordan Model**.
-- **Multi-Currency & Arabic Tafqeet Engine:** Automatic numeric-to-Arabic-words conversion separating Dinars & Fils (`JOD` 3 decimals), `USD`, and `EUR` with RTL/LTR suffix handling.
-- **Print-Ready Landscape Output & mPDF Audit Reports:** Crossing options (`A/C Payee Only`, `& Co.`), Arabic font selection (`Cairo`, `Tajawal`, `Amiri`, `Noto Naskh Arabic`), and searchable date-range cheque history.
-- **Role-Based Approval & SMTP Alerts:** Admin approval workflow (`is_approved` / `is_admin` middleware) with automated email notifications.
+## Tech Stack
+- **Backend:** PHP 8.x, Laravel, SQLite / MySQL
+- **Frontend:** Blade, inline CSS, JavaScript
+- **PDFs:** mPDF / print-ready cheque templates
 
-## Quick Start
+## How to Run Locally
 
+### Option 1 — Windows (1-Click, Silent)
+1. Double-click **`START.bat`** — starts the server silently at `http://127.0.0.1:8000`.
+2. Double-click **`STOP.bat`** to shut down cleanly.
+
+### Option 2 — Manual CLI
 ```bash
-git clone https://github.com/AmmarAl-saadi/Cheques-Generator.git
-cd Cheques-Generator
 composer install
-npm install
 cp .env.example .env
 php artisan key:generate
-php artisan migrate
-npm run prod
-php artisan serve
+php artisan migrate --seed
+php artisan serve --host=127.0.0.1 --port=8000
 ```
 
-Open `http://127.0.0.1:8000` in your browser.
+## Security Notes
+- CORS in `config/cors.php` is restricted to `APP_URL` rather than wildcard `*`.
+- Set `APP_ENV=production`, `APP_DEBUG=false`, and unique credentials on any live server.
 
----
-
-## License & Copyright
-
-**Copyright © 2026 Ammar Al-Saadi.** All rights reserved. See [LICENSE](./LICENSE).  
-[Portfolio & Live Demos](https://ammaral-saadi.github.io/Portfolio) · [LinkedIn](https://www.linkedin.com/in/ammar-al-saadi) · [GitHub](https://github.com/AmmarAl-saadi) · ammar.bzns@outlook.com
+## Copyright
+© **Ammar Al-Saadi**. All rights reserved.

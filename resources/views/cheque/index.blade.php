@@ -23,7 +23,7 @@
 
     .sidebar-panel {
         flex: 1 1 30%;
-        background-color: #0b1a75;
+        background-color: #66001F;
         color: var(--white);
         border-radius: 8px;
         padding: 1.5rem;
@@ -54,7 +54,7 @@
 
     /* TOP INQUIRY BANNER */
     .inquiry-banner {
-        background: linear-gradient(90deg, #0b1a75 0%, #15329c 100%);
+        background: #66001F;
         color: white;
         border-radius: 6px;
         padding: 1rem 2rem;
@@ -72,7 +72,7 @@
 
     .banner-logo-icon {
         background-color: white;
-        color: #0b1a75;
+        color: #66001F;
         width: 40px;
         height: 40px;
         border-radius: 50%;
@@ -90,7 +90,7 @@
     }
 
     .banner-logo-text span {
-        color: #10b981;
+        color: #1B7F5B;
     }
 
     .banner-right {
@@ -108,7 +108,7 @@
         display: flex;
         align-items: center;
         gap: 0.5rem;
-        color: #10b981;
+        color: #1B7F5B;
         font-weight: 700;
         font-size: 1.05rem;
         direction: ltr;
@@ -134,15 +134,15 @@
     .select-group label {
         font-size: 0.85rem;
         font-weight: 700;
-        color: #4b5563;
+        color: #6E5A60;
         text-align: center;
     }
 
     .select-input-styled {
         width: 100%;
         background-color: #f9fafb;
-        color: #1f2937;
-        border: 1px solid #d1d5db;
+        color: #2B1B21;
+        border: 1px solid #D8CBB4;
         border-radius: 4px;
         padding: 0.5rem;
         font-family: var(--cairo);
@@ -168,7 +168,7 @@
         display: flex;
         align-items: center;
         gap: 0.4rem;
-        color: #93c5fd;
+        color: #F5D9E0;
     }
 
     .field-tool-icon {
@@ -185,7 +185,7 @@
         width: 14px;
         height: 14px;
         cursor: pointer;
-        accent-color: #3b82f6;
+        accent-color: #66001F;
     }
 
     .field-title-box {
@@ -199,8 +199,8 @@
     .sidebar-input {
         width: 100%;
         background-color: white;
-        color: #1f2937;
-        border: 1px solid #d1d5db;
+        color: #2B1B21;
+        border: 1px solid #D8CBB4;
         border-radius: 4px;
         padding: 0.45rem 0.6rem;
         font-family: var(--cairo);
@@ -209,12 +209,12 @@
     }
 
     .sidebar-input:focus {
-        border-color: #60a5fa;
+        border-color: #9A1B3D;
     }
 
     .btn-reset-light {
         width: 100%;
-        background-color: #0077ff;
+        background-color: #66001F;
         color: white;
         border: none;
         border-radius: 4px;
@@ -227,12 +227,12 @@
     }
 
     .btn-reset-light:hover {
-        background-color: #0062d1;
+        background-color: #52001A;
     }
 
     /* CHEQUE PREVIEW SPECIFIC DESIGN */
     .cheque-border-frame {
-        border: 4px solid #002db3;
+        border: 4px solid #66001F;
         border-radius: 8px;
         padding: 4px;
         background-color: white;
@@ -446,13 +446,13 @@
     .signature-label {
         font-size: var(--cheque-label-size);
         font-weight: 700;
-        color: #4b5563;
+        color: #6E5A60;
     }
 
     .signature-value {
         font-size: var(--cheque-font-size);
         font-weight: 700;
-        color: #0b1a75;
+        color: #66001F;
     }
 
     .cheque-bottom-stamp-logo {
@@ -463,7 +463,7 @@
     }
 
     .stamp-logo-icon {
-        background-color: #0b1a75;
+        background-color: #66001F;
         color: white;
         border-radius: 50%;
         width: 25px;
@@ -478,11 +478,11 @@
     .stamp-logo-text {
         font-size: 0.7rem;
         font-weight: 800;
-        color: #0b1a75;
+        color: #66001F;
     }
 
     .stamp-logo-text span {
-        color: #10b981;
+        color: #1B7F5B;
     }
 
     .bottom-disclaimer {
@@ -503,7 +503,7 @@
 
     .btn-submit-save {
         flex: 3;
-        background-color: #0077ff;
+        background-color: #66001F;
         color: white;
         border: none;
         border-radius: 4px;
@@ -520,12 +520,12 @@
     }
 
     .btn-submit-save:hover {
-        background-color: #0062d1;
+        background-color: #52001A;
     }
 
     .btn-print-large {
         flex: 1;
-        background-color: #10b981;
+        background-color: #1B7F5B;
         color: white;
         border: none;
         border-radius: 4px;
@@ -542,7 +542,7 @@
     }
 
     .btn-print-large:hover {
-        background-color: #059669;
+        background-color: #15684A;
     }
 
     /* Mobile/Responsive scaling for Cheque Preview */
@@ -936,8 +936,7 @@
                 </div>
                 <div class="field-title-box">
                     <span>{{ __('Font Type') }}</span>
-                    <span>🅰️</span>
-                </div>
+                    </div>
             </div>
             <select id="font_type" class="sidebar-input">
                 <option value="Cairo" {{ (old('font_type', $latestCheque->font_type ?? '') == 'Cairo') ? 'selected' : '' }}>Cairo</option>
@@ -951,13 +950,12 @@
         <div class="sidebar-field-container">
             <div class="sidebar-field-header">
                 <div class="field-left-tools">
-                    <span class="field-tool-icon">⚙️</span>
+                    <span class="field-tool-icon">تعديل</span>
                     <input type="checkbox" class="field-checkbox" checked disabled>
                 </div>
                 <div class="field-title-box">
                     <span>{{ __('Cheque Date') }}</span>
-                    <span>📅</span>
-                </div>
+                    </div>
             </div>
             <input type="date" name="cheque_date" id="cheque_date" form="chequeForm" class="sidebar-input"
                    value="{{ old('cheque_date', $latestCheque->cheque_date ?? date('Y-m-d')) }}" required>
@@ -967,13 +965,12 @@
         <div class="sidebar-field-container">
             <div class="sidebar-field-header">
                 <div class="field-left-tools">
-                    <span class="field-tool-icon">⚙️</span>
+                    <span class="field-tool-icon">تعديل</span>
                     <input type="checkbox" class="field-checkbox" checked disabled>
                 </div>
                 <div class="field-title-box">
                     <span>{{ __('Beneficiary Name') }}</span>
-                    <span>👤</span>
-                </div>
+                    </div>
             </div>
             <input type="text" name="beneficiary_name" id="beneficiary_name" form="chequeForm" class="sidebar-input"
                    value="{{ old('beneficiary_name', $latestCheque->beneficiary_name ?? '') }}"
@@ -984,13 +981,12 @@
         <div class="sidebar-field-container">
             <div class="sidebar-field-header">
                 <div class="field-left-tools">
-                    <span class="field-tool-icon">⚙️</span>
+                    <span class="field-tool-icon">تعديل</span>
                     <input type="checkbox" class="field-checkbox" checked disabled>
                 </div>
                 <div class="field-title-box">
                     <span>{{ __('Amount') }}</span>
-                    <span>$</span>
-                </div>
+                    </div>
             </div>
             <input type="number" step="any" name="amount" id="amount" form="chequeForm" class="sidebar-input"
                    value="{{ old('amount', isset($latestCheque) ? ($latestCheque->amount_jd + ($latestCheque->amount_fils / 1000)) : '') }}"
@@ -1001,12 +997,11 @@
         <div class="sidebar-field-container">
             <div class="sidebar-field-header">
                 <div class="field-left-tools">
-                    <span class="field-tool-icon">⚙️</span>
+                    <span class="field-tool-icon">تعديل</span>
                 </div>
                 <div class="field-title-box">
                     <span>{{ __('Currency') }}</span>
-                    <span>💵</span>
-                </div>
+                    </div>
             </div>
             <select name="currency" id="currency" form="chequeForm" class="sidebar-input">
                 <option value="JD" {{ (old('currency', $latestCheque->currency ?? '') == 'JD') ? 'selected' : '' }}>{{ __('Jordanian Dinar') }}</option>
@@ -1019,13 +1014,12 @@
         <div class="sidebar-field-container">
             <div class="sidebar-field-header">
                 <div class="field-left-tools">
-                    <span class="field-tool-icon">⚙️</span>
+                    <span class="field-tool-icon">تعديل</span>
                     <input type="checkbox" id="enable_paid_for" class="field-checkbox" {{ (isset($latestCheque) && is_null($latestCheque->paid_for)) ? '' : 'checked' }}>
                 </div>
                 <div class="field-title-box">
                     <span>{{ __('Paid For') }}</span>
-                    <span>🏷️</span>
-                </div>
+                    </div>
             </div>
             <input type="text" name="paid_for" id="paid_for" form="chequeForm" class="sidebar-input"
                    value="{{ old('paid_for', $latestCheque->paid_for ?? '') }}"
@@ -1037,13 +1031,12 @@
         <div class="sidebar-field-container">
             <div class="sidebar-field-header">
                 <div class="field-left-tools">
-                    <span class="field-tool-icon">⚙️</span>
+                    <span class="field-tool-icon">تعديل</span>
                     <input type="checkbox" id="enable_line_type" class="field-checkbox" {{ (isset($latestCheque) && is_null($latestCheque->line_type)) ? '' : 'checked' }}>
                 </div>
                 <div class="field-title-box">
                     <span>{{ __('Crossing') }}</span>
-                    <span>👤</span>
-                </div>
+                    </div>
             </div>
             <select name="line_type" id="line_type" form="chequeForm" class="sidebar-input">
                 <option value="">{{ __('None') }}</option>
@@ -1053,7 +1046,7 @@
             
             <div style="margin-top: 0.5rem; display: flex; align-items: center; gap: 0.5rem; justify-content: flex-end; direction: rtl;">
                 <input type="checkbox" id="crossing_lines" name="crossing_lines" value="1" {{ (old('crossing_lines', $latestCheque->crossing_lines ?? 1) == 1) ? 'checked' : '' }} form="chequeForm" style="width: 15px; height: 15px; cursor: pointer;">
-                <label for="crossing_lines" style="font-size: 0.85rem; color: #cbd5e1; cursor: pointer; user-select: none;">مع خطين أفقين (With 2 lines)</label>
+                <label for="crossing_lines" style="font-size: 0.85rem; color: #D8CBB4; cursor: pointer; user-select: none;">مع خطين أفقين (With 2 lines)</label>
             </div>
         </div>
 

@@ -13,20 +13,20 @@
     
     <style>
         :root {
-            --navy: #1E3A8A;
-            --blue: #2563EB;
-            --sky: #38BDF8;
-            --gold: #d4a017;
+            --navy: #66001F;
+            --blue: #7F0A2B;
+            --sky: #9A1B3D;
+            --gold: #66001F;
             --cheque-bg: #f5f0e8;
             --cheque-border: #1a3a6b;
             --white: #ffffff;
-            --gray-100: #f0f4f8;
-            --gray-200: #e2e8f0;
-            --gray-600: #4b5563;
-            --gray-700: #374151;
-            --gray-800: #1f2937;
-            --danger: #dc2626;
-            --cairo: 'Cairo', sans-serif;
+            --gray-100: #FEFCEF;
+            --gray-200: #E9E0CE;
+            --gray-600: #6E5A60;
+            --gray-700: #554248;
+            --gray-800: #2B1B21;
+            --danger: #C0392B;
+            --cairo: 'Plus Jakarta Sans', 'Cairo', sans-serif;
         }
 
         * {
@@ -143,14 +143,14 @@
         }
 
         .alert-success {
-            background-color: #d1fae5;
-            color: #065f46;
+            background-color: #E3F5EC;
+            color: #1B7F5B;
             border: 1px solid #a7f3d0;
         }
 
         .alert-danger {
-            background-color: #fee2e2;
-            color: #991b1b;
+            background-color: #FDECEA;
+            color: #C0392B;
             border: 1px solid #fca5a5;
         }
 
@@ -177,6 +177,7 @@
     <nav class="navbar">
         <a href="{{ route('cheque.index') }}" class="navbar-brand">
             <img src="{{ asset('logo.png') }}" alt="Logo" style="height: 48px; width: auto; object-fit: contain;">
+            <span style="color: var(--navy); font-weight: 800; font-size: 1.3rem;">شيكاتي</span>
         </a>
 
         <div style="display: flex; gap: 1rem; align-items: center;">
@@ -191,29 +192,26 @@
             @auth
             <div class="navbar-menu">
                 @if(!str_contains(request()->header('User-Agent'), 'Electron'))
-                    <a href="{{ asset('Cheques_Setup.exe') }}" class="nav-link" download style="color: #10b981; border: 1px solid #10b981; display: inline-flex; align-items: center; gap: 0.3rem;">
-                        💻 {{ __('Download Desktop App') }} (.exe)
-                    </a>
                     @if(auth()->user()->is_admin)
                     <a href="{{ route('admin.users.index') }}" class="nav-link" style="color: var(--gold); border: 1px solid var(--gold);">
-                        {{ __('Manage Users') }}
+ {{ __('Manage Users') }}
                     </a>
                     @endif
                 @endif
                 <a href="{{ route('cheque.history') }}" class="nav-link">
-                    {{ __('Cheque History') }} ({{ auth()->user()->cheques()->count() }})
+ {{ __('Cheque History') }} ({{ auth()->user()->cheques()->count() }})
                 </a>
                 @if(!str_contains(request()->header('User-Agent'), 'Electron'))
                     <a href="{{ route('profile.edit') }}" class="nav-link" style="display: inline-flex; align-items: center; gap: 0.3rem;">
-                        👤 {{ __('Profile Settings') }}
+ {{ __('Profile Settings') }}
                     </a>
                     <span class="user-info">
-                        {{ __('Welcome, :name', ['name' => auth()->user()->name]) }}
+ {{ __('Welcome, :name', ['name' => auth()->user()->name]) }}
                     </span>
                     <form method="POST" action="{{ route('logout') }}" style="display: inline;">
                         @csrf
                         <button type="submit" class="btn-logout">
-                            {{ __('Logout') }}
+ {{ __('Logout') }}
                         </button>
                     </form>
                 @endif

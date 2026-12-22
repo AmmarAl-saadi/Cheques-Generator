@@ -12,20 +12,20 @@
 
     <style>
         :root {
-            --navy: #0f172a;
-            --navy-light: #1e293b;
-            --sky: #0284c7;
-            --sky-light: #e0f2fe;
-            --gold: #d97706;
-            --gray-50: #f8fafc;
-            --gray-100: #f1f5f9;
-            --gray-200: #e2e8f0;
-            --gray-300: #cbd5e1;
-            --gray-700: #334155;
-            --gray-800: #1e293b;
+            --navy: #2B1B21;
+            --navy-light: #3D0012;
+            --sky: #7F0A2B;
+            --sky-light: #FBEFF2;
+            --gold: #B26A00;
+            --gray-50: #FEFCEF;
+            --gray-100: #F8F3E2;
+            --gray-200: #E9E0CE;
+            --gray-300: #D8CBB4;
+            --gray-700: #554248;
+            --gray-800: #3D0012;
             --white: #ffffff;
-            --green: #10b981;
-            --green-light: #d1fae5;
+            --green: #1B7F5B;
+            --green-light: #E3F5EC;
             --purple: #8b5cf6;
             --purple-light: #ede9fe;
             --font-family: 'Cairo', sans-serif;
@@ -39,7 +39,7 @@
 
         body {
             font-family: var(--font-family);
-            background-color: #f3f4f6;
+            background-color: #FEFCEF;
             color: var(--gray-800);
             line-height: 1.5;
             padding: 0;
@@ -92,12 +92,12 @@
         }
 
         .btn-primary {
-            background-color: #0066ff;
+            background-color: #66001F;
             color: var(--white);
         }
 
         .btn-primary:hover {
-            background-color: #0052cc;
+            background-color: #52001A;
         }
 
         .btn-secondary {
@@ -209,7 +209,7 @@
         .title-divider {
             width: 100px;
             height: 4px;
-            background-color: #0066ff;
+            background-color: #66001F;
             margin: 0.5rem auto 0;
             border-radius: 2px;
             position: relative;
@@ -220,7 +220,7 @@
             position: absolute;
             width: 6px;
             height: 6px;
-            background-color: #0066ff;
+            background-color: #66001F;
             border-radius: 50%;
             bottom: -1px;
             {{ app()->getLocale() == 'ar' ? 'left: -12px;' : 'right: -12px;' }}
@@ -474,9 +474,9 @@
         }
 
         .page-num.active {
-            background-color: #0066ff;
+            background-color: #66001F;
             color: var(--white);
-            border-color: #0066ff;
+            border-color: #66001F;
         }
 
         /* SVG Icon Utility Styles */
@@ -779,8 +779,8 @@
                                         <form action="{{ route('cheque.destroy', $cheque->id) }}" method="POST" style="display: inline;" onsubmit="return confirm('{{ __('Are you sure you want to delete this cheque?') }}')">
                                             @csrf
                                             @method('DELETE')
-                                            <button type="submit" class="btn-view-details" style="color: #ef4444; border-color: #fca5a5;">
-                                                <svg class="icon-svg" viewBox="0 0 24 24" style="width: 14px; height: 14px; color: #ef4444;">
+                                            <button type="submit" class="btn-view-details" style="color: #C0392B; border-color: #fca5a5;">
+                                                <svg class="icon-svg" viewBox="0 0 24 24" style="width: 14px; height: 14px; color: #C0392B;">
                                                     <path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z"/>
                                                 </svg>
                                                 {{ __('Delete') }}

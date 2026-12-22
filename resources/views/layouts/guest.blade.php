@@ -13,18 +13,18 @@
 
     <style>
         :root {
-            --navy: #1E3A8A;
-            --blue: #2563EB;
-            --sky: #38BDF8;
-            --gold: #d4a017;
+            --navy: #66001F;
+            --blue: #7F0A2B;
+            --sky: #9A1B3D;
+            --gold: #66001F;
             --white: #ffffff;
-            --gray-100: #f0f4f8;
-            --gray-200: #e2e8f0;
-            --gray-600: #4b5563;
-            --gray-700: #374151;
-            --gray-800: #1f2937;
-            --danger: #dc2626;
-            --cairo: 'Cairo', sans-serif;
+            --gray-100: #FEFCEF;
+            --gray-200: #E9E0CE;
+            --gray-600: #6E5A60;
+            --gray-700: #554248;
+            --gray-800: #2B1B21;
+            --danger: #C0392B;
+            --cairo: 'Plus Jakarta Sans', 'Cairo', sans-serif;
         }
 
         * {
@@ -39,7 +39,7 @@
 
         body {
             font-family: var(--cairo);
-            background: linear-gradient(135deg, #1E3A8A 0%, #0f172a 100%);
+            background: #FEFCEF;
             color: var(--gray-800);
             min-height: 100vh;
             display: flex;
@@ -53,7 +53,8 @@
             max-width: 480px;
             background-color: var(--white);
             border-radius: 16px;
-            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.25), 0 10px 10px -5px rgba(0, 0, 0, 0.15);
+            box-shadow: 0 2px 16px rgba(61, 0, 18, 0.08);
+            border: 1px solid var(--gray-200);
             padding: 2.5rem;
             position: relative;
             overflow: hidden;
@@ -67,7 +68,7 @@
             left: 0;
             right: 0;
             height: 6px;
-            background: linear-gradient(90deg, var(--gold) 0%, var(--sky) 100%);
+            background: #66001F;
         }
 
         .auth-logo {
@@ -122,15 +123,15 @@
         }
 
         .form-control:focus {
-            border-color: var(--blue);
-            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+            border-color: var(--navy);
+            box-shadow: 0 0 0 3px rgba(102, 0, 31, 0.15);
         }
 
         /* Error/Validation Alert */
         .alert-errors {
-            background-color: #fee2e2;
+            background-color: #FDECEA;
             border: 1px solid #fca5a5;
-            color: #991b1b;
+            color: #C0392B;
             padding: 0.85rem 1rem;
             border-radius: 8px;
             margin-bottom: 1.5rem;
@@ -144,9 +145,9 @@
         }
 
         .alert-status {
-            background-color: #d1fae5;
+            background-color: #E3F5EC;
             border: 1px solid #a7f3d0;
-            color: #065f46;
+            color: #1B7F5B;
             padding: 0.85rem 1rem;
             border-radius: 8px;
             margin-bottom: 1.5rem;
@@ -228,8 +229,9 @@
     <div class="auth-container">
         <div class="auth-logo">
             <a href="/" class="logo-text">
-                <img src="{{ asset('logo.png') }}" alt="Logo" style="height: 60px; width: auto; object-fit: contain;">
+                <img src="{{ asset('logo.png') }}" alt="Logo" style="height: 60px; width: auto; object-fit: contain; display: block; margin: 0 auto 0.5rem;">
             </a>
+            <div style="font-size: 1.6rem; font-weight: 800; color: var(--navy); line-height: 1.2;">شيكاتي</div>
         </div>
         
         {{ $slot }}

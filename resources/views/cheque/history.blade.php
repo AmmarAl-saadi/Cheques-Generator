@@ -14,20 +14,20 @@
     }
 
     :root {
-        --navy: #0f172a;
-        --navy-light: #1e293b;
-        --sky: #0284c7;
-        --sky-light: #e0f2fe;
-        --gold: #d97706;
-        --gray-50: #f8fafc;
-        --gray-100: #f1f5f9;
-        --gray-200: #e2e8f0;
-        --gray-300: #cbd5e1;
-        --gray-700: #334155;
-        --gray-800: #1e293b;
+        --navy: #2B1B21;
+        --navy-light: #3D0012;
+        --sky: #7F0A2B;
+        --sky-light: #FBEFF2;
+        --gold: #B26A00;
+        --gray-50: #FEFCEF;
+        --gray-100: #F8F3E2;
+        --gray-200: #E9E0CE;
+        --gray-300: #D8CBB4;
+        --gray-700: #554248;
+        --gray-800: #3D0012;
         --white: #ffffff;
-        --green: #10b981;
-        --green-light: #d1fae5;
+        --green: #1B7F5B;
+        --green-light: #E3F5EC;
         --purple: #8b5cf6;
         --purple-light: #ede9fe;
         --font-family: 'Cairo', sans-serif;
@@ -35,7 +35,7 @@
 
     .history-container {
         font-family: var(--font-family);
-        background-color: #f3f4f6;
+        background-color: #FEFCEF;
         color: var(--gray-800);
         padding: 1.5rem;
         border-radius: 12px;
@@ -72,12 +72,12 @@
     }
 
     .btn-primary {
-        background-color: #0066ff;
+        background-color: #66001F;
         color: var(--white);
     }
 
     .btn-primary:hover {
-        background-color: #0052cc;
+        background-color: #52001A;
     }
 
     /* Title Area */
@@ -97,7 +97,7 @@
     .title-divider {
         width: 100px;
         height: 4px;
-        background-color: #0066ff;
+        background-color: #66001F;
         margin: 0.5rem auto 0;
         border-radius: 2px;
         position: relative;
@@ -108,7 +108,7 @@
         position: absolute;
         width: 6px;
         height: 6px;
-        background-color: #0066ff;
+        background-color: #66001F;
         border-radius: 50%;
         bottom: -1px;
         {{ app()->getLocale() == 'ar' ? 'left: -12px;' : 'right: -12px;' }}
@@ -366,7 +366,7 @@
     <div class="toolbar-actions-top">
         <div></div>
         <div>
-            <a href="{{ route('cheque.report') }}" target="_blank" class="btn btn-primary" style="background-color: #0066ff; gap: 0.5rem;">
+            <a href="{{ route('cheque.report') }}" target="_blank" class="btn btn-primary" style="background-color: #66001F; gap: 0.5rem;">
                 <svg class="icon-svg" viewBox="0 0 24 24">
                     <path d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"/>
                 </svg>
@@ -437,7 +437,7 @@
                     <label for="to_date" style="font-size: 0.85rem; font-weight: 700; color: var(--gray-700);">إلى:</label>
                     <input type="date" name="to_date" id="to_date" class="search-input" value="{{ request('to_date') }}" style="width: 140px; padding: 0.4rem 0.6rem;">
                 </div>
-                <button type="submit" class="btn btn-primary" style="background-color: #0066ff; padding: 0.45rem 1rem;">
+                <button type="submit" class="btn btn-primary" style="background-color: #66001F; padding: 0.45rem 1rem;">
                     {{ __('Filter') }}
                 </button>
                 @if(request('from_date') || request('to_date'))
@@ -546,8 +546,8 @@
                                     <form action="{{ route('cheque.destroy', $cheque->id) }}" method="POST" style="display: inline;" onsubmit="return confirm('{{ __('Are you sure you want to delete this cheque?') }}')">
                                         @csrf
                                         @method('DELETE')
-                                        <button type="submit" class="btn-view-details" style="color: #ef4444; border-color: #fca5a5;">
-                                            <svg class="icon-svg" viewBox="0 0 24 24" style="width: 14px; height: 14px; color: #ef4444;">
+                                        <button type="submit" class="btn-view-details" style="color: #C0392B; border-color: #fca5a5;">
+                                            <svg class="icon-svg" viewBox="0 0 24 24" style="width: 14px; height: 14px; color: #C0392B;">
                                                 <path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z"/>
                                             </svg>
                                             {{ __('Delete') }}
